@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Work+Sans:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Work Sans', sans-serif;
+  background: #0e1414;
+  color: #d6e2dc;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px 15px 10px;
+  border-bottom: 1px solid #243232;
+}
+
+header img {
+  max-width: 260px;
+}
+
+/* NAV */
+nav {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: #7ea89b;
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: #f07a3f;
+  border-bottom: 1px solid #f07a3f;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #7ea89b;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* CONTENT */
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* RUBRIKER */
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #7ea89b;
+  border-bottom: 1px solid #243232;
+  padding-bottom: 5px;
+}
+
+/* LISTOR */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #1f2a2a;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid #243232;
+  font-size: 0.9rem;
+  color: #7ea89b;
+}
+
+/* MOBIL */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* ========================== */
+/* BAND OCH BANDMEDLEMMAR CSS */
+/* ========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Work+Sans:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Work Sans', sans-serif;
+  background: #0e1414;
+  color: #d6e2dc;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px 15px 10px;
+  border-bottom: 1px solid #243232;
+}
+
+header img {
+  max-width: 260px;
+}
+
+/* NAV */
+nav {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: #7ea89b;
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: #f07a3f;
+  border-bottom: 1px solid #f07a3f;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #7ea89b;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* CONTENT */
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* RUBRIKER */
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #7ea89b;
+  border-bottom: 1px solid #243232;
+  padding-bottom: 5px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ========================== */
+/* HISTORISKA BAND-BILDER */
+/* ========================== */
+.band-bilder {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0 30px;
+}
+
+.band-bilder img {
+  background-color: #152323;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 250px;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.band-bilder img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* ========================== */
+/* BANDMEDLEMMAR – PROFFSIGA KORT */
+/* ========================== */
+
+/* wrapper för medlemmar */
+.medlemmar-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* individuella kort */
+.medlem {
+  background-color: #152323;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  text-align: center;
+  flex: 0 0 200px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+}
+
+.medlem img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.medlem h3 {
+  margin: 10px 0 5px;
+  color: #7ea89b;
+}
+
+.medlem p {
+  margin: 0 10px 10px;
+  font-size: 0.9rem;
+  color: #d6e2dc;
+}
+
+/* hover */
+.medlem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* ========================== */
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid #243232;
+  font-size: 0.9rem;
+  color: #7ea89b;
+}
+
+/* ========================== */
+/* MOBILRESPONSIVT */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+  }
+
+  .band-bilder, .medlemmar-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .band-bilder img, .medlem {
+    max-width: 80%;
+    height: 180px;
+    margin-bottom: 20px;
+  }
+
+  .medlem img {
+    height: 180px;
+  }
+}
